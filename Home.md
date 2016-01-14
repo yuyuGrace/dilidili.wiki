@@ -63,3 +63,4 @@ CDN缓存那些事-腾讯云官方论坛
 七天学会ASP.NET MVC (六)——线程问题、异常处理、自定义URL - 葡萄城控件技术团队 - 博客园
 SQL Server表分区 - 张龙豪 - 博客园
 http://blog.csdn.net/yanghua_kobe/article/details/6961216
+https://github.com/codeinthedark/editor/pull/1
