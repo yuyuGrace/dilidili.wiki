@@ -4,7 +4,7 @@ http://www.cnblogs.com/kingcat/archive/2011/12/23/2299823.html
 ROLLBACK TRAN
 sql 中的三大范式http://www.cnblogs.com/haofaner/archive/2011/12/20/2294461.html
 和笛卡尔乘积http://www.360doc.com/content/14/1229/21/7635_436727229.shtml
-
+SQL 使用 Join 好还是多次 Select 好，还有不用join，三者效率比较（算法详细）
 创建window service——http://www.cnblogs.com/xiaopin/archive/2011/11/09/2242180.html
 
 lock（http://www.cnblogs.com/apsnet/archive/2012/07/08/2581475.html）和using (TransactionScope transcation = new TransactionScope(TransactionScopeOption.Required, new TransactionOptions() { IsolationLevel = System.Transactions.IsolationLevel.ReadCommitted }))
