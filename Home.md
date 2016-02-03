@@ -10,3 +10,6 @@ SQL 使用 Join 好还是多次 Select 好，还有不用join，三者效率比�
 lock（http://www.cnblogs.com/apsnet/archive/2012/07/08/2581475.html）和using (TransactionScope transcation = new TransactionScope(TransactionScopeOption.Required, new TransactionOptions() { IsolationLevel = System.Transactions.IsolationLevel.ReadCommitted }))
                     {transcation.Complete();
                     }的区别
+
+
+设计模式：http://www.cnblogs.com/BoyXiao/archive/2010/05/07/1729376.html?login=1
