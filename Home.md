@@ -15,3 +15,4 @@ lock（http://www.cnblogs.com/apsnet/archive/2012/07/08/2581475.html）和using 
 设计模式：http://www.cnblogs.com/BoyXiao/archive/2010/05/07/1729376.html?login=1
 网站缓存分类:
 http://dcross.iteye.com/blog/721468
+客户端缓存：浏览器缓存、网关或代理服务器缓存,服务器端缓存：页面缓存、数据缓存、数据库缓存
