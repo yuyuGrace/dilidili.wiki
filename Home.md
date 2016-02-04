@@ -13,3 +13,5 @@ lock（http://www.cnblogs.com/apsnet/archive/2012/07/08/2581475.html）和using 
 
 
 设计模式：http://www.cnblogs.com/BoyXiao/archive/2010/05/07/1729376.html?login=1
+网站缓存分类:
+http://dcross.iteye.com/blog/721468
