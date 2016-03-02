@@ -24,3 +24,9 @@ SqlTransaction.Rollback();——http://www.cnblogs.com/tylerdonet/archive/2013/0
 sqlbulkcopy——http://www.cnblogs.com/zfanlong1314/archive/2013/02/05/2892998.html
 C#中的Timer类http://www.cnblogs.com/goody9807/archive/2011/11/28/2266374.html
 Asp.net集成Windows域账户登陆（AD登录）http://www.cnblogs.com/tengs2000/articles/1370345.html
+
+HTML5 FileReader——http://blog.csdn.net/yaoyuan_difang/article/details/38582697
+
+https://developer.mozilla.org/zh-CN/docs/Web/API/FileReader
+
+session和cookie的区别：session总是有过期时间（默认20分钟），cookie保存在客户端浏览器
