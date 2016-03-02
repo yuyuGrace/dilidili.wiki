@@ -19,7 +19,7 @@ http://dcross.iteye.com/blog/721468
 
 
 
-Git——http://blog.jobbole.com/25775/
+Git——http://blog.jobbole.com/25775/     http://www.oschina.net/news/12542/git-and-svn    
 SqlTransaction.Rollback();——http://www.cnblogs.com/tylerdonet/archive/2013/04/06/3002920.html
 sqlbulkcopy——http://www.cnblogs.com/zfanlong1314/archive/2013/02/05/2892998.html
 C#中的Timer类http://www.cnblogs.com/goody9807/archive/2011/11/28/2266374.html
