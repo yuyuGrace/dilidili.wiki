@@ -36,3 +36,5 @@ session和cookie的区别：session总是有过期时间（默认20分钟），
 如果设置了过期时间，浏览器就会把cookie保存到硬盘上，关闭后再次打开浏览器，这些cookie依然有效直到超过设定的过期时间。存储在硬盘上的cookie可以在不同的浏览器进程间共享，比如两个IE窗口。而对于保存在内存的cookie，不同的浏览器有不同的处理方式。
 cookie.setmaxage设置为0时，会马上在浏览器上删除指定的cookie
 cookie.setmaxage设置为-1时，代表关闭当前浏览器即失效。
+
+数据库第一范式，第二范式……———http://www.zhihu.com/question/24696366
