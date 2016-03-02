@@ -16,3 +16,10 @@ lock（http://www.cnblogs.com/apsnet/archive/2012/07/08/2581475.html）和using 
 网站缓存分类:
 http://dcross.iteye.com/blog/721468
 客户端缓存：浏览器缓存、网关或代理服务器缓存,服务器端缓存：页面缓存、数据缓存、数据库缓存
+
+
+
+Git——http://blog.jobbole.com/25775/
+SqlTransaction.Rollback();
+sqlbulkcopy——http://www.cnblogs.com/zfanlong1314/archive/2013/02/05/2892998.html
+C#中的Timer类http://www.cnblogs.com/goody9807/archive/2011/11/28/2266374.html
