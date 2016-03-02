@@ -41,3 +41,6 @@ cookie.setmaxage设置为-1时，代表关闭当前浏览器即失效。
 第一范式：列只占一行，即不能有某些属性有子属性；
 第二范式：非主键必须完全依赖于主键，不能只依赖主键的一部分；
 第三范式：列中不能有传递依赖；
+
+哈希表和dictionary的区别：http://www.cnblogs.com/akwwl/p/3680376.html
+C#值类型和引用类型http://www.cnblogs.com/siqing99/archive/2012/04/03/2430918.html
