@@ -44,3 +44,7 @@ cookie.setmaxage设置为-1时，代表关闭当前浏览器即失效。
 
 哈希表和dictionary的区别：http://www.cnblogs.com/akwwl/p/3680376.html
 C#值类型和引用类型http://www.cnblogs.com/siqing99/archive/2012/04/03/2430918.html
+
+Network Monitor(获取http包和里面的tcp包具体信息，不能获取https的包，而用fiddler可以)
+Debug Diagnose抓dump工具，然后用windebug分析。
+性能优化：最常用的为iis log分析
