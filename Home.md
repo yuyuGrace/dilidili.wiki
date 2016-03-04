@@ -47,4 +47,10 @@ C#值类型和引用类型http://www.cnblogs.com/siqing99/archive/2012/04/03/243
 
 Network Monitor(获取http包和里面的tcp包具体信息，不能获取https的包，而用fiddler可以)
 Debug Diagnose抓dump工具，然后用windebug分析。
-性能优化：最常用的为iis log分析
+性能优化：最常用的为iis log分析——http://www.qdexun.cn/jsp/news/shownews.do?method=GetqtnewsdetailAction&id=936
+
+解析一次http请求的最优http://www.tuicool.com/articles/BZRJn2y
+DNS解析http://blog.csdn.net/sat472291519/article/details/7386646 还有 http://www.zhihu.com/topic/19581904/top-answers    
+DOM树-Render树-RenderLayer树 对应关系——http://blog.csdn.net/tuhuolong/article/details/7742058还有更好的：http://www.w3school.com.cn/htmldom/  
+ 
+前端页面渲染部分：http://www.zhihu.com/question/20117417  
