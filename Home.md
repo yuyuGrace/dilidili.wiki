@@ -54,3 +54,7 @@ DNS解析http://blog.csdn.net/sat472291519/article/details/7386646 还有 http:/
 DOM树-Render树-RenderLayer树 对应关系——http://blog.csdn.net/tuhuolong/article/details/7742058还有更好的：http://www.w3school.com.cn/htmldom/  
  
 前端页面渲染部分：http://www.zhihu.com/question/20117417  
+聚集索引和非聚集索引的区别——http://jingyan.baidu.com/article/e73e26c0f1e82d24acb6a75d.html  
+主键与聚集索引的区别——http://blog.csdn.net/zhangsuiwen/article/details/5087154
+SQL Server 查询性能优化——http://blog.jobbole.com/85480/（理解），其他http://www.cnblogs.com/chillsrc/archive/2012/09/04/2671092.html 
+B树 ——http://www.cnblogs.com/syxchina/archive/2011/03/02/2197251.html
