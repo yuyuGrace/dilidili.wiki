@@ -58,3 +58,42 @@ DOM树-Render树-RenderLayer树 对应关系——http://blog.csdn.net/tuhuolong
 主键与聚集索引的区别——http://blog.csdn.net/zhangsuiwen/article/details/5087154
 SQL Server 查询性能优化——http://blog.jobbole.com/85480/（理解），其他http://www.cnblogs.com/chillsrc/archive/2012/09/04/2671092.html 
 B树 ——http://www.cnblogs.com/syxchina/archive/2011/03/02/2197251.html
+
+
+cookie的相关操作：http://www.cnblogs.com/newsouls/archive/2012/11/12/2766567.html
+
+function switchVersion(version) {
+    deleteCookie("VersionType");
+    addCookie("VersionType", version, 720);
+    location.reload();
+}
+
+function addCookie(name, value, expiresHours) {
+    var cookieString = name + "=" + escape(value);
+    //判断是否设置过期时间 
+    if (expiresHours > 0) {
+        var date = new Date();
+        date.setTime(date.getTime() + expiresHours * 3600 * 1000);
+        cookieString = cookieString + "; expires=" + date.toGMTString() + ";  path=/";
+    }
+    document.cookie = cookieString;
+}
+function getCookie(name) {
+    var strCookie = document.cookie;
+    var arrCookie = strCookie.split("; ");
+    for (var i = 0; i < arrCookie.length; i++) {
+        var arr = arrCookie[i].split("=");
+        if (arr[0] == name) return arr[1];
+    }
+    return "";
+}
+
+function deleteCookie(name) {
+    var date = new Date();
+    date.setTime(date.getTime() - 10000);
+    document.cookie = name + "=v; expires=" + date.toGMTString();
+}
+
+站长工具：非常有用的工具：http://tool.chinaz.com/tools/hash.aspx（http://seo.chinaz.com/?m=&host=www.vipabc.com）
+哈希算法，加密算法：http://www.cnblogs.com/leoo2sk/archive/2010/10/01/hash-and-encrypt.html
+散列算法，散列与哈希（http://blog.csdn.net/forgotaboutgirl/article/details/7258109）
