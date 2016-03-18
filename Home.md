@@ -115,3 +115,34 @@ function deleteCookie(name) {
 Response.RedirectToRoutePermanent(string routeName)辅助方法，可以用来通过URL导向引擎做临时或永久性的重新定向。
 
 现在已经用到ASP.NET 4.0 Web Forms中。通常用Response.RedirectPermanent() 方法来进行SEO网站优化。
+
+多语系：
+http://www.cnblogs.com/kim01/archive/2013/02/16/2913539.html
+务必要判!=null
+cookiehelper(泛型方法的使用！！！)
+ public static T Get<T>(string cookieName)
+        {
+            try
+            {
+                if (HttpContext.Current.Request.Cookies[cookieName] != null)
+                {
+                    string source = HttpContext.Current.Request.Cookies[cookieName].Value;
+                    if (!String.IsNullOrEmpty(source))
+                    {
+                        try
+                        {
+                            return JsonConvert.DeserializeObject<T>(source);
+                        }
+                        catch (Exception ex)
+                        {
+                            _logger.Error("{0}：DeserializeObject ERROR!!!\tCookieName:{1}\t，source:{2}\t,Exception:{3}", "Get", cookieName, source, ex.ToString());
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                _logger.Error("{0}：ERROR!!!\tCookieName:{1}\t，Exception:{2}", "Get", cookieName, ex.ToString());
+            }
+            return default(T);
+        }
