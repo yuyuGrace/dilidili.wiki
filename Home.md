@@ -119,7 +119,7 @@ Response.RedirectToRoutePermanent(string routeName)辅助方法，可以用来�
 多语系：
 http://www.cnblogs.com/kim01/archive/2013/02/16/2913539.html
 务必要判!=null
-cookiehelper(泛型方法的使用！！！)
+cookiehelper(泛型方法的使用！！！)http://www.cnblogs.com/Youhei/archive/2010/05/16/1736844.html
  public static T Get<T>(string cookieName)
         {
             try
