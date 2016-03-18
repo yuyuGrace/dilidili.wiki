@@ -146,3 +146,70 @@ cookiehelper(泛型方法的使用！！！)http://www.cnblogs.com/Youhei/archiv
             }
             return default(T);
         }
+
+
+
+
+
+protected void ExecuteReader(string cmdStr, CommandType cmdType, List<SqlParameter> sqlParams, string connectionString, Action<SqlDataReader> action, int cmdTimeout = 30)
+        {
+            string parameter = "";
+            Stopwatch watch = new Stopwatch();
+            watch.Start();
+            try
+            {
+                using (SqlConnection conn = new SqlConnection())
+                using (SqlCommand cmd = new SqlCommand())
+                {
+                    if (String.IsNullOrEmpty(connectionString))
+                    {
+                        connectionString = _muchnewdb;
+                    }
+                    conn.ConnectionString = connectionString;
+                    cmd.CommandText = cmdStr;
+                    cmd.CommandType = cmdType;
+                    cmd.CommandTimeout = cmdTimeout;
+                    cmd.Connection = conn;
+                    if (sqlParams != null && sqlParams.Count > 0)
+                        cmd.Parameters.AddRange(sqlParams.ToArray());
+                    conn.Open();
+                    using (var rd = cmd.ExecuteReader())
+                    {
+                        while (rd.Read())
+                        {
+                            action(rd);
+                        }
+                    }
+                }
+            }
+            catch (Exception ex)
+            {
+                var sb = new StringBuilder();
+                sb.AppendLine("[ExecuteReader Error]");
+                sb.AppendLine(connectionString);
+                sb.AppendLine(cmdStr);
+                if (sqlParams != null && sqlParams.Count > 0)
+                foreach (var sqlParam in sqlParams)
+                {
+                    sb.AppendLine(string.Format("{0}, {1}", sqlParam.ParameterName, sqlParam.Value));
+                }
+                sb.AppendLine("Exception:" + ex.ToString());
+                _logger.Error(sb.ToString(), ex);
+                throw ex;
+            }
+            finally
+            {
+                watch.Stop();
+                if (sqlParams != null && sqlParams.Count > 0)
+                foreach (var sqlParam in sqlParams)
+                {
+                    parameter += string.Format(" {0}:{1} ,", sqlParam.ParameterName, sqlParam.Value);
+                }
+                for (int i = 0; i < 200; i++)
+                {
+                    cmdStr = cmdStr.Replace("  ", " ");
+                    cmdStr = cmdStr.Replace("\t", " ");
+                }
+                _loggerPerformance.Trace("{0} ms - {2} {1}", watch.ElapsedMilliseconds.ToString().PadLeft(8, ' '), cmdStr.Replace("\r\n", ""), parameter);
+            }
+        }
