@@ -1,0 +1,8 @@
+appsetting中的key值获取应该写成公共方法
+using 有顺序的
+Datetime.Now可换成Datetime.UTCNow
+传入参数之后首先要进行判空
+重复代码可用继承解决
+readcommit使用sql事务来同时进行两笔写入
+view中的时间转换抽到公共方法中
+streamWriter可直接使用（不一定要有filestream）
