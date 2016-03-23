@@ -1,0 +1,1 @@
+="UPDATE dbo.News SET NewsPublishtime="&TEXT(B642,"'YYYY/MM/DD HH:MM'")&" WHERE NewsId = "&A642
